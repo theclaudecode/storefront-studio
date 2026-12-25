@@ -77,13 +77,13 @@ h2{
 section{padding:clamp(64px,8vw,120px) 0}
 
 /* 1. utility bar */
-.utility-bar{background:var(--forest);color:var(--sage);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase}
+.utility-bar{background:var(--forest);color:var(--sage);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;padding:0}
 .utility-bar .container{display:flex;justify-content:space-between;align-items:center;height:40px;gap:20px}
 .utility-bar a{color:var(--bone)}
 .utility-bar a:hover{color:var(--clay)}
 
 /* 2. header */
-.header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.header{background:var(--paper);padding:0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
 .header .container{display:flex;align-items:center;justify-content:space-between;gap:32px;height:88px}
 .wordmark{display:flex;flex-direction:column;gap:5px}
 .wordmark .mark{font-family:'Archivo',sans-serif;font-weight:800;font-size:21px;letter-spacing:.05em;line-height:1}
@@ -225,7 +225,7 @@ section{padding:clamp(64px,8vw,120px) 0}
 .contact .btn{margin-top:8px;width:100%;padding:20px 30px}
 
 /* 12. footer */
-.footer{background:#0B1410;color:rgba(244,240,230,.72);padding:64px 0 30px}
+.footer{background:#0B1410;padding-top:64px;padding-bottom:30px;color:rgba(244,240,230,.72);padding:64px 0 30px}
 .footer .container{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;align-items:start}
 .footer .wordmark .mark{color:var(--bone);font-size:18px}
 .footer .wordmark .sub{color:var(--sage)}
@@ -317,7 +317,7 @@ section{padding:clamp(64px,8vw,120px) 0}
 .stamp i{width:7px;height:7px;background:var(--clay);border-radius:50%}
 .stamp u{text-decoration:underline;text-underline-offset:2px}
 @media print{.stamp,.ribbon{display:none}}
-  </style>
+</style>
 </head>
 <body>
 
